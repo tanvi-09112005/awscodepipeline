@@ -1,0 +1,12 @@
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo "Installing dependencies (none for static site)"
+  build:
+    commands:
+      - echo "Building and packaging static site..."
+artifacts:
+  files:
+    - '**/*'
